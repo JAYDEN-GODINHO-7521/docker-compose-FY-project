@@ -1,5 +1,5 @@
 # docker-compose-FY-project
-follow up project for what I learned from IBM devops certification. I implemented microservices architecture to one of my project following what I learned from the course.
+As a follow-up project to my IBM DevOps certification, I applied a microservices architecture to one of my existing projects, leveraging the concepts and practices I learned during the course.
 
 commands:
 docker compose --env-file ./dev.env up    
